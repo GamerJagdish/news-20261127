@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>World Dispatch · Friday 27 November 2026</title>
+<style>
+  :root {
+    --paper: #f6f0e4; --card: #fffcf6; --ink: #13202f; --muted: #344052; --rule: #d6c8ae; --navy: #17324a; --red: #b0262d; --teal: #1d6f73;
+    --na: #2d5ea8; --la: #c2611a; --eu: #3a69b8; --ru: #7b3f9e; --af: #2c8a4a; --me: #b07a1e; --sa: #b23a62; --ea: #1f7f86; --se: #5a8c2b; --oc: #3557c0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; background: var(--paper); }
+  body { font-family: Bahnschrift, 'Segoe UI', Arial, sans-serif; color: var(--ink); position: relative; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .semi { font-family: 'Bahnschrift SemiCondensed', Bahnschrift, 'Segoe UI', sans-serif; }
+  .abs { position: absolute; }
+
+  /* masthead */
+  #mast { left: 0; top: 0; width: 1024px; height: 84px; border-top: 5px solid var(--navy); }
+  #logo { left: 16px; top: 14px; width: 112px; font-family: Georgia, serif; font-weight: 700; font-size: 23px; line-height: 25px; color: var(--navy); }
+  #logo i { display: inline-block; width: 17px; height: 17px; border-radius: 50%; background: var(--red); vertical-align: -2px; margin-left: 3px;
+            background-image: radial-gradient(circle at 50% 50%, transparent 5px, #fff 5px, #fff 6px, transparent 6px); }
+  #logo:after { content: ''; position: absolute; left: 122px; top: 2px; width: 1px; height: 52px; background: var(--rule); }
+  #date { left: 140px; top: 4px; width: 870px; text-align: center; font-family: Georgia, serif; font-weight: 700; font-size: 66px; line-height: 76px; letter-spacing: -1px; color: var(--navy); white-space: nowrap; }
+  #topbar { left: 0; top: 84px; width: 1024px; height: 30px; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: space-around; font-size: 20px; font-weight: 600; }
+  #topbar span:before { content: '•'; color: #f2c46b; margin-right: 9px; }
+
+  /* lead cards */
+  .lead { top: 120px; width: 324px; height: 214px; }
+  .art { position: absolute; left: 0; top: 0; overflow: hidden; border: 1.5px solid var(--navy); background: #ddd; }
+  .art svg { display: block; }
+  .num { position: absolute; left: 7px; top: 7px; background: #fffcf6; color: var(--navy); border: 1.5px solid var(--navy); font-size: 14px; font-weight: 700; padding: 1px 5px; line-height: 16px; }
+  .meta { position: absolute; display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 700; letter-spacing: .5px; color: var(--red); text-transform: uppercase; }
+  .tag { color: #fff; font-size: 10.5px; padding: 1px 5px; letter-spacing: .6px; line-height: 13px; }
+  .t-OFFICIAL { background: #2f6b46; } .t-CLAIM { background: #a3342a; } .t-CLOSE { background: #4a5a70; } .t-REPORT { background: #3c5e94; }
+  .lead .art { width: 324px; height: 116px; }
+  .lead .meta { left: 0; top: 120px; width: 324px; }
+  .lead h2 { position: absolute; left: 0; top: 136px; width: 324px; font-family: Georgia, serif; font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -.8px; white-space: nowrap; }
+  .lead p { position: absolute; left: 0; top: 172px; width: 324px; font-size: 15.5px; line-height: 19px; color: var(--muted); }
+
+  /* medium cards */
+  .card { width: 324px; height: 80px; }
+  .card .art { width: 112px; height: 78px; }
+  .card .num { left: 4px; top: 4px; font-size: 11.5px; line-height: 13px; padding: 0 4px; }
+  .card .meta { left: 120px; top: 0; width: 204px; font-size: 11.5px; white-space: nowrap; }
+  .card h3 { position: absolute; left: 120px; top: 14px; width: 210px; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-weight: 700; font-size: 24px; line-height: 28px; white-space: nowrap; letter-spacing: -.2px; }
+  .card p { position: absolute; left: 120px; top: 43px; width: 206px; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 15px; line-height: 17px; color: var(--muted); }
+  .hr { position: absolute; left: 16px; width: 992px; height: 1px; background: var(--rule); }
+
+  /* stat band */
+  #stats { left: 0; top: 592px; width: 1024px; height: 58px; background: #16344c; display: flex; align-items: center; color: #fff; }
+  #stats div { flex: 1; display: flex; align-items: center; padding: 0 12px 0 16px; border-right: 1px solid #3d5a73; height: 40px; }
+  #stats div:last-child { border-right: 0; }
+  #stats b { font-family: Georgia, serif; font-size: 33px; color: #f2c46b; margin-right: 10px; white-space: nowrap; letter-spacing: -.8px; }
+  #stats span { font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 15px; line-height: 17px; color: #e7edf3; white-space: nowrap; }
+
+  /* also on friday */
+  #alsohead { left: 16px; top: 656px; width: 992px; height: 32px; display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--navy); }
+  #alsohead h4 { font-family: Georgia, serif; font-size: 29px; line-height: 32px; font-weight: 700; color: var(--navy); }
+  #alsohead span { font-size: 14px; font-weight: 700; color: var(--red); letter-spacing: .6px; padding-bottom: 4px; }
+  #chips { left: 16px; top: 692px; width: 992px; height: 19px; display: flex; gap: 3px; }
+  #chips span { flex: auto; color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: .4px; display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  .col { top: 716px; width: 324px; }
+  .d { height: 20px; display: flex; align-items: center; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 16.5px; line-height: 20px; white-space: nowrap; overflow: hidden; font-weight: 600; letter-spacing: -.1px; }
+  .d:nth-child(odd) { background: #efe7d6; }
+  .d i { font-style: normal; width: 24px; flex: none; color: #fff; font-size: 12.5px; font-weight: 700; text-align: center; margin-right: 6px; height: 20px; line-height: 20px; }
+  .d b { font-weight: 700; margin-right: 4px; }
+
+  /* map, timeline, date check */
+  #maph { font-family: Georgia, serif; font-size: 21px; font-weight: 700; color: var(--navy); display: flex; justify-content: space-between; align-items: baseline; }
+  #maph span { font-family: Bahnschrift, sans-serif; font-size: 11.5px; color: var(--red); letter-spacing: .5px; }
+  #tl { display: flex; gap: 8px; margin-top: 6px; }
+  #tl h5 { font-family: Georgia, serif; font-size: 17px; line-height: 19px; color: var(--navy); width: 62px; flex: none; padding-top: 4px; }
+  #tl ul { list-style: none; border-left: 2px dotted var(--red); padding-left: 8px; }
+  #tl li { font-size: 14.5px; line-height: 17.5px; white-space: nowrap; }
+  #tl li b { color: var(--red); display: inline-block; width: 44px; }
+  #dc { margin-top: 6px; border: 2px solid var(--red); background: #fbecea; padding: 4px 8px; }
+  #dc h5 { font-size: 17px; color: var(--red); letter-spacing: .6px; display: flex; justify-content: space-between; align-items: baseline; }
+  #dc h5 span { font-size: 11px; }
+  #dc div { font-size: 13.5px; line-height: 17px; white-space: nowrap; }
+  #dc div b { color: var(--red); margin-right: 5px; }
+  #foot { left: 0; top: 1004px; width: 1024px; height: 20px; background: var(--navy); color: #dfe6ee; font-size: 11.5px; display: flex; justify-content: space-between; align-items: center; padding: 0 16px; letter-spacing: .4px; }
+</style>
+</head>
+<body>
+<div id="mast" class="abs">
+  <div id="logo" class="abs">World<br>Dispatch</div>
+  <div id="date" class="abs">Friday 27 November 2026</div>
+</div>
+<div id="topbar" class="abs"><span>New Zealand vote ends in deadlock</span><span>China stocks jump 3.7%</span><span>Iran denies Kuwait raid</span></div>
+<div id="leads"></div>
+<div id="stats" class="abs"></div>
+<div id="alsohead" class="abs"><h4>Also on Friday</h4><span id="alsocount"></span></div>
+<div id="chips" class="abs"></div>
+<div id="c1" class="abs col" style="left:16px"></div>
+<div id="c2" class="abs col" style="left:350px"></div>
+<div id="c3" class="abs col" style="left:684px"></div>
+<div id="foot" class="abs"><span>RNZ · ABC · AL JAZEERA · FRANCE 24 · EURONEWS · AFRICANEWS · DAWN · MERCOPRESS</span><span>OFFICIAL on record · CLAIM one side · CLOSE final prices · REPORT media</span></div>
+
+<script>
+const R = { NA: ['N. America', 'na'], LA: ['Latin America', 'la'], EU: ['Europe', 'eu'], RU: ['Russia–Ukraine', 'ru'], ME: ['Middle East', 'me'],
+            AF: ['Africa', 'af'], SA: ['South Asia', 'sa'], EA: ['East Asia', 'ea'], SE: ['SE Asia', 'se'], OC: ['Oceania', 'oc'] };
+
+// ---------- illustrations: flat scenes, large 324x116, small 112x78 ----------
+const sky = (id, a, b) => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>`;
+const ART = {
+  nz: `<svg width="324" height="116" viewBox="0 0 324 116">${sky('g1', '#bfe3e8', '#f3ead2')}
+    <rect width="324" height="116" fill="url(#g1)"/>
+    <path d="M0 86 Q40 70 80 80 T170 76 T250 82 T324 74 V116 H0Z" fill="#7fae8c"/>
+    <path d="M0 96 Q60 86 120 94 T240 92 T324 90 V116 H0Z" fill="#5d8f6c"/>
+    <!-- the Beehive -->
+    <g transform="translate(18 26)">
+      <rect x="8" y="58" width="92" height="8" fill="#8b8f95"/>
+      <path d="M14 58 V30 Q54 6 94 30 V58Z" fill="#e9e4d8"/>
+      ${[0,1,2,3,4].map(i => `<rect x="${18 + i*0}" y="${34 + i*5}" width="72" height="2" fill="#9aa3ab" opacity=".7"/>`).join('')}
+      <path d="M22 28 Q54 4 86 28" fill="none" stroke="#b9b2a2" stroke-width="2"/>
+      <path d="M30 18 Q54 -2 78 18 V24 Q54 6 30 24Z" fill="#c3b9a4"/>
+      <rect x="50" y="-4" width="8" height="10" fill="#6f7782"/><rect x="53" y="-14" width="2" height="12" fill="#45505d"/>
+      <path d="M55 -14 h12 v7 h-12z" fill="#1f3c74"/><path d="M57 -11 h2 v1 h-2z M62 -12 h2 v1 h-2z" fill="#c8102e"/>
+      ${[0,1,2,3,4,5,6,7].map(i => `<rect x="${20 + i*9}" y="40" width="5" height="16" fill="#5d6b78"/>`).join('')}
+    </g>
+    <!-- hemicycle 65 | 65 -->
+    <g transform="translate(232 92)">
+      ${(() => { let s = ''; const rows = [[30, 9], [42, 13], [54, 17], [66, 21]]; let k = 0, total = 60;
+        rows.forEach(([r, n]) => { for (let i = 0; i < n; i++) { const a = Math.PI - (i + .5) * Math.PI / n; const x = r * Math.cos(a), y = -r * Math.sin(a);
+          const left = x < -0.5 || (Math.abs(x) <= .5 && i % 2); s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.4" fill="${left ? '#1f5fa8' : '#c8382f'}"/>`; } });
+        return s; })()}
+      <rect x="-1" y="-74" width="2" height="76" fill="#13202f"/>
+      <rect x="-34" y="-12" width="68" height="18" rx="3" fill="#fffcf6" stroke="#13202f" stroke-width="1.5"/>
+      <text x="0" y="2" text-anchor="middle" font-size="14" fill="#13202f" font-family="Bahnschrift" font-weight="700">65 | 65</text>
+    </g>
+    <text x="160" y="40" font-size="10" fill="#13202f" font-family="Bahnschrift" font-weight="700" opacity=".0">.</text>
+  </svg>`,
+
+  mkts: `<svg width="324" height="116" viewBox="0 0 324 116">${sky('g2', '#203a5c', '#5a6f8f')}
+    <rect width="324" height="116" fill="url(#g2)"/>
+    <circle cx="276" cy="26" r="13" fill="#f5c76a" opacity=".9"/>
+    <!-- Shanghai skyline -->
+    <g fill="#14273f">
+      <rect x="0" y="78" width="24" height="38"/><rect x="26" y="66" width="16" height="50"/><rect x="44" y="84" width="20" height="32"/>
+      <rect x="70" y="36" width="5" height="80"/><circle cx="72.5" cy="56" r="8"/><circle cx="72.5" cy="80" r="6"/><rect x="71.5" y="20" width="2" height="18"/>
+      <path d="M96 116 V40 L104 30 L112 40 V116Z"/><path d="M118 116 V28 h12 l4 8 V116Z"/><rect x="138" y="70" width="18" height="46"/>
+      <rect x="160" y="88" width="164" height="28"/>
+    </g>
+    <g fill="#f6d78c" opacity=".7">${[0,1,2,3,4,5].map(i => `<rect x="${100 + (i%2)*6}" y="${48 + i*9}" width="3" height="4"/><rect x="${121 + (i%2)*5}" y="${40 + i*11}" width="3" height="4"/>`).join('')}</g>
+    <!-- rising candlesticks -->
+    <g transform="translate(166 0)">
+      <rect x="0" y="0" width="152" height="112" rx="4" fill="#0e1b2c" opacity=".82"/>
+      ${[[12, 78, 92, 0], [28, 70, 84, 1], [44, 76, 88, 0], [60, 58, 76, 1], [76, 46, 62, 1], [92, 50, 58, 0], [108, 30, 50, 1], [124, 16, 34, 1]].map(([x, t, b, up]) =>
+        `<rect x="${x + 4}" y="${t - 6}" width="1.5" height="${b - t + 12}" fill="${up ? '#5fd38a' : '#e0695c'}"/><rect x="${x}" y="${t}" width="10" height="${b - t}" fill="${up ? '#3fbf6f' : '#d9544a'}"/>`).join('')}
+      <path d="M10 96 L40 82 L70 70 L100 48 L140 18" fill="none" stroke="#f2c46b" stroke-width="2.5"/><path d="M140 18 l-11 1 l6 8z" fill="#f2c46b"/>
+      <text x="10" y="106" font-size="11" fill="#9fb3c8" font-family="Bahnschrift">SHANGHAI · SEOUL · TOKYO</text>
+    </g>
+  </svg>`,
+
+  iran: `<svg width="324" height="116" viewBox="0 0 324 116">${sky('g3', '#f4d7a6', '#f7ecd8')}
+    <rect width="324" height="116" fill="url(#g3)"/>
+    <circle cx="60" cy="30" r="15" fill="#f6b25e"/>
+    <path d="M0 84 Q80 74 160 82 T324 78 V116 H0Z" fill="#dfb77c"/><path d="M0 96 Q90 88 180 96 T324 92 V116 H0Z" fill="#c99a5d"/>
+    <!-- radar site -->
+    <g transform="translate(118 30)">
+      <rect x="0" y="40" width="60" height="22" fill="#d8d2c4"/><rect x="6" y="46" width="8" height="8" fill="#8d8a80"/><rect x="20" y="46" width="8" height="8" fill="#8d8a80"/>
+      <path d="M40 40 a14 14 0 0 1 28 0z" fill="#ecebe6"/><rect x="38" y="40" width="32" height="22" fill="#cfc8b8"/>
+      <rect x="84" y="20" width="3" height="42" fill="#58606a"/><path d="M70 10 Q86 30 102 10 Z" fill="#9aa5b0" stroke="#58606a" stroke-width="1.5"/>
+      <path d="M58 40 C50 20 70 10 60 -8 C74 4 80 18 72 40Z" fill="#6c6660" opacity=".55"/>
+      <path d="M62 40 C58 26 70 20 64 6 C72 14 76 26 70 40Z" fill="#4a4540" opacity=".55"/>
+    </g>
+    <!-- Kuwait flag and Iran flag with a "denied" line between, read as diplomacy -->
+    <g transform="translate(232 30)">
+      <rect x="0" y="0" width="40" height="24" fill="#007a3d"/><rect x="0" y="8" width="40" height="8" fill="#fff"/><rect x="0" y="16" width="40" height="8" fill="#ce1126"/><path d="M0 0 l10 6 v12 l-10 6z" fill="#000"/>
+      <rect x="48" y="0" width="40" height="24" fill="#239f40"/><rect x="48" y="8" width="40" height="8" fill="#fff"/><rect x="48" y="16" width="40" height="8" fill="#da0000"/>
+      <rect x="-2" y="24" width="2" height="40" fill="#5b5249"/><rect x="46" y="24" width="2" height="40" fill="#5b5249"/>
+    </g>
+    <!-- drone -->
+    <g transform="translate(26 58) rotate(-8)" fill="#3b3a3e"><path d="M0 6 L40 4 L44 6 L40 8 Z"/><path d="M16 6 L10 -6 L22 5Z"/><path d="M16 6 L10 18 L22 7Z"/><path d="M2 6 l-4 -6 h4z"/></g>
+  </svg>`,
+
+  france: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s1', '#cfe0f0', '#f4efe4')}
+    <rect width="112" height="78" fill="url(#s1)"/>
+    <path d="M30 70 L36 22 L38 6 L40 22 L46 70 h-5 l-3 -14 l-3 14z" fill="#3c4a5e"/><rect x="32" y="44" width="12" height="2" fill="#3c4a5e"/><rect x="34" y="30" width="8" height="2" fill="#3c4a5e"/>
+    <path d="M0 70 h112 v8 h-112z" fill="#8fa38a"/>
+    <rect x="58" y="14" width="48" height="42" rx="3" fill="#fffcf6" stroke="#3c4a5e"/>
+    <path d="M62 22 L72 28 L82 26 L92 40 L102 48" fill="none" stroke="#c8382f" stroke-width="2.5"/><path d="M102 48 l-7 -1 l4 -5z" fill="#c8382f"/>
+    <rect x="62" y="50" width="40" height="1" fill="#9aa3ab"/></svg>`,
+
+  india: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s2', '#f6d9b4', '#fbf1e2')}
+    <rect width="112" height="78" fill="url(#s2)"/>
+    <ellipse cx="56" cy="62" rx="50" ry="10" fill="#c9b58e"/>
+    <path d="M14 62 V40 Q56 22 98 40 V62Z" fill="#e8d2ad"/>
+    ${[0,1,2,3,4,5,6,7,8,9].map(i => `<rect x="${18 + i*8}" y="42" width="4" height="18" fill="#a5845a"/>`).join('')}
+    <path d="M14 40 Q56 22 98 40" fill="none" stroke="#a5845a" stroke-width="2"/>
+    <rect x="54" y="14" width="2" height="18" fill="#6b5a44"/><rect x="56" y="14" width="16" height="4" fill="#ff9933"/><rect x="56" y="18" width="16" height="4" fill="#fff"/><rect x="56" y="22" width="16" height="4" fill="#138808"/>
+    <circle cx="64" cy="20" r="1.4" fill="#1a3a8a"/></svg>`,
+
+  latvia: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s3', '#9bb8d3', '#dfe8ee')}
+    <rect width="112" height="78" fill="url(#s3)"/>
+    ${[0,1,2,3,4,5,6,7,8,9,10].map(i => `<path d="M${i*11} 78 l5 -20 l5 20z" fill="${i%2 ? '#2f5a44' : '#3b6b51'}"/>`).join('')}
+    <g fill="#4c5866"><path d="M20 30 L52 26 L56 28 L52 30 Z"/><path d="M36 28 L28 18 L42 27Z"/><path d="M36 28 L28 38 L42 29Z"/><path d="M22 28 l-4 -5 h4z"/></g>
+    <g fill="#4c5866" transform="translate(30 16)"><path d="M20 30 L52 26 L56 28 L52 30 Z"/><path d="M36 28 L28 18 L42 27Z"/><path d="M36 28 L28 38 L42 29Z"/></g>
+    <path d="M14 29 h-14 M44 45 h-26" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+    <g transform="translate(92 14)" fill="#2a2a2a"><rect x="-6" y="-1" width="12" height="2"/><circle cx="-6" cy="0" r="3" fill="none" stroke="#2a2a2a"/><circle cx="6" cy="0" r="3" fill="none" stroke="#2a2a2a"/></g>
+  </svg>`,
+
+  gaza: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s4', '#e8d8c4', '#f6efe4')}
+    <rect width="112" height="78" fill="url(#s4)"/>
+    <path d="M0 64 l10 -16 h12 l6 8 l8 -20 h14 v28z" fill="#a89a88"/><path d="M60 64 v-22 l10 -6 l12 8 v20z" fill="#bcae9a"/><rect x="0" y="64" width="112" height="14" fill="#cbbca6"/>
+    <rect x="60" y="10" width="40" height="52" fill="#fffcf6" stroke="#5a4c3e"/><rect x="60" y="10" width="40" height="12" fill="#e9c400"/>
+    <rect x="65" y="28" width="30" height="2" fill="#7a6b5a"/><rect x="65" y="34" width="26" height="2" fill="#7a6b5a"/><rect x="65" y="40" width="30" height="2" fill="#7a6b5a"/><rect x="65" y="46" width="22" height="2" fill="#7a6b5a"/></svg>`,
+
+  hunger: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s5', '#f3c27a', '#f8e6c4')}
+    <rect width="112" height="78" fill="url(#s5)"/>
+    <circle cx="84" cy="20" r="11" fill="#e9893a"/>
+    <rect x="0" y="52" width="112" height="26" fill="#c99560"/>
+    <path d="M8 60 l12 4 l-4 6 M40 56 l8 10 l12 -4 M70 62 l10 -4 l8 10 M96 56 l6 12" stroke="#8a5a34" stroke-width="1.3" fill="none"/>
+    ${[18, 36, 54].map(x => `<path d="M${x} 52 V30" stroke="#8c7a3a" stroke-width="2"/><path d="M${x} 38 q-9 -2 -12 6 M${x} 34 q8 -2 11 6 M${x} 44 q-8 0 -10 6" stroke="#a08a40" stroke-width="2" fill="none"/>`).join('')}
+    <path d="M70 52 q6 -18 14 -6 q2 -10 8 -2" fill="none" stroke="#8c7a3a" stroke-width="2"/></svg>`,
+
+  congo: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s6', '#b6d6d2', '#e9efe2')}
+    <rect width="112" height="78" fill="url(#s6)"/>
+    <path d="M0 44 Q20 24 40 38 T80 30 T112 36 V78 H0Z" fill="#4f8a55"/><path d="M0 56 Q30 44 60 54 T112 50 V78 H0Z" fill="#3a6f43"/>
+    <path d="M0 70 Q50 60 112 66 V78 H0Z" fill="#9c7a4e"/>
+    <g transform="translate(46 50)"><rect x="0" y="0" width="34" height="12" fill="#6b6a3c"/><rect x="22" y="-8" width="12" height="9" fill="#7a7944"/><rect x="25" y="-6" width="6" height="4" fill="#bcd3dd"/>
+      <path d="M0 0 h22 v-8 q-11 -6 -22 0z" fill="#5d5c33"/><circle cx="7" cy="13" r="4" fill="#222"/><circle cx="27" cy="13" r="4" fill="#222"/></g>
+    <path d="M86 56 h18 m-6 -5 l6 5 l-6 5" stroke="#13202f" stroke-width="2.2" fill="none"/></svg>`,
+
+  cloud: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s7', '#1c2b45', '#33507a')}
+    <rect width="112" height="78" fill="url(#s7)"/>
+    ${[0,1,2,3,4,5,6,7,8,9,10,11].map(i => `<circle cx="${(i*37)%112}" cy="${(i*23)%30 + 4}" r=".9" fill="#cfe0f5"/>`).join('')}
+    <path d="M20 46 a12 12 0 0 1 10 -18 a16 16 0 0 1 30 -4 a12 12 0 0 1 20 10 a10 10 0 0 1 2 20 h-58 a8 8 0 0 1 -4 -8z" fill="#dfe9f5"/>
+    <g transform="translate(46 30)"><path d="M2 10 v-6 a6 6 0 0 1 12 0" fill="none" stroke="#c8382f" stroke-width="2.5" transform="rotate(-25 8 6)"/><rect x="0" y="10" width="16" height="13" rx="2" fill="#c8382f"/><rect x="7" y="14" width="2" height="5" fill="#fff"/></g>
+    <rect x="24" y="62" width="64" height="12" fill="#22324e"/>${[0,1,2,3,4,5,6,7].map(i => `<rect x="${28 + i*7.5}" y="66" width="4" height="4" fill="${i%3 ? '#5fd38a' : '#e0695c'}"/>`).join('')}</svg>`,
+
+  skate: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s8', '#cfe3f3', '#eef5fa')}
+    <rect width="112" height="78" fill="url(#s8)"/>
+    <rect x="0" y="16" width="112" height="14" fill="#2a4a7a"/>${[0,1,2,3,4,5,6,7,8,9,10,11,12,13].map(i => `<circle cx="${4 + i*8}" cy="23" r="2.4" fill="${['#f0b37a','#d9d2c2','#8a6a52'][i%3]}"/>`).join('')}
+    <ellipse cx="56" cy="62" rx="56" ry="16" fill="#e6f1f8"/><path d="M20 66 q30 -14 70 -2" fill="none" stroke="#b5cfe0" stroke-width="1.5"/>
+    <g transform="translate(56 34)" fill="#1d2a44"><circle cx="0" cy="-2" r="4"/><path d="M-3 2 h6 l2 14 h-10z"/><path d="M-3 4 l-14 -6 l1 -2 l14 4z"/><path d="M3 4 l14 -8 l1 2 l-14 8z"/>
+      <path d="M-3 16 l-2 14 h3 l2 -12z"/><path d="M2 16 l10 10 l-2 2 l-10 -9z"/><rect x="-7" y="30" width="8" height="1.5"/></g></svg>`,
+
+  brazil: `<svg width="112" height="78" viewBox="0 0 112 78">${sky('s9', '#a9d4ee', '#eaf4f0')}
+    <rect width="112" height="78" fill="url(#s9)"/>
+    <rect x="0" y="56" width="112" height="22" fill="#9bbd7a"/><rect x="0" y="54" width="112" height="4" fill="#e7e3d8"/>
+    <rect x="50" y="12" width="7" height="42" fill="#f4f1ea" stroke="#8a8f96" stroke-width=".8"/><rect x="59" y="12" width="7" height="42" fill="#f4f1ea" stroke="#8a8f96" stroke-width=".8"/><rect x="50" y="30" width="16" height="3" fill="#d9d5cc"/>
+    <path d="M14 54 a16 9 0 0 1 32 0z" fill="#f4f1ea" stroke="#8a8f96" stroke-width=".8"/><path d="M72 46 a16 9 0 0 0 32 0z" fill="#f4f1ea" stroke="#8a8f96" stroke-width=".8"/><rect x="86" y="46" width="4" height="8" fill="#d9d5cc"/>
+    <rect x="6" y="54" width="100" height="2" fill="#cfcabf"/></svg>`,
+};
+
+// ---------- stories ----------
+const LEADS = [
+  { n: '01', art: 'nz', r: 'OC', at: [174.8, -41.3], place: 'Wellington, New Zealand', tag: 'OFFICIAL', h: 'NZ election deadlocked',
+    p: 'Final count gives Luxon’s coalition 65 of 130 seats, one short of a majority.' },
+  { n: '02', art: 'mkts', r: 'EA', at: [121.5, 31.2], place: 'Shanghai / Seoul / Tokyo', tag: 'CLOSE', h: 'China stocks jump 3.7%',
+    p: 'State support pledge lifts Shanghai; Kospi +4.3%, Nikkei +2.1% as AI rout eases.' },
+  { n: '03', art: 'iran', r: 'ME', at: [48, 29.4], place: 'Tehran / Kuwait City', tag: 'CLAIM', h: 'Iran denies Kuwait raid',
+    p: 'Araghchi calls the raid that killed 2 Italians “suspicious”; offers a joint probe.' },
+];
+const CARDS = [
+  { n: '04', art: 'france', r: 'EU', at: [2.35, 48.9], place: 'Paris', tag: 'OFFICIAL', h: 'France in recession', p: 'Q3 GDP revised to −0.2% after flat Q2; CPI eases to 2.9%.' },
+  { n: '05', art: 'india', r: 'SA', at: [77.2, 28.6], place: 'New Delhi', tag: 'REPORT', h: 'Bill for 815 MPs', p: 'Cabinet clears plan to lift seats from 543, freeze to 2051.' },
+  { n: '06', art: 'latvia', r: 'EU', at: [27.5, 56.5], place: 'Ludza, Latvia', tag: 'OFFICIAL', h: 'NATO jets scrambled', p: 'Drone briefly enters Latvia’s airspace; alerts in 2 towns.' },
+  { n: '07', art: 'gaza', r: 'ME', at: [34.4, 31.5], place: 'Gaza · Amnesty', tag: 'REPORT', h: 'Amnesty: 22,331 dead', p: 'Women and girls killed in Gaza since Oct 2023, report says.' },
+  { n: '08', art: 'hunger', r: 'AF', at: [30, 13], place: 'Rome · FAO–WFP', tag: 'OFFICIAL', h: '16 hunger hotspots', p: 'El Niño hits southern Africa; famine risk in Sudan.' },
+  { n: '09', art: 'congo', r: 'AF', at: [29.2, -0.2], place: 'Lubero, DR Congo', tag: 'OFFICIAL', h: 'Uganda to pull out', p: 'UPDF to hand the town to Congo’s army within 2 weeks.' },
+  { n: '10', art: 'cloud', r: 'NA', at: [-77, 38.9], place: 'Washington', tag: 'REPORT', h: 'USAF cloud hacked', p: 'Hackers breach Air Force’s Cloud One; Cyber Command called.' },
+  { n: '11', art: 'skate', r: 'EA', at: [139.7, 35.7], place: 'Tokyo · NHK Trophy', tag: 'OFFICIAL', h: 'Malinin world record', p: '114.81 in the short programme beats Chen’s 113.97.' },
+  { n: '12', art: 'brazil', r: 'LA', at: [-47.9, -15.8], place: 'Brasília', tag: 'REPORT', h: 'Lula picks a banker', p: 'Bradesco chair Trabuco, 75, to be finance minister.' },
+];
+const STATS = [
+  ['20.1%', 'China’s industrial<br>profit jump, October'],
+  ['3.025m', 'jobless in Germany,<br>up 9,000 in November'],
+  ['4.1%', 'Spain’s inflation, two<br>days before its vote'],
+  ['7 days', 'in a row above 2°C<br>of warming: a first'],
+];
+const D = [
+  ['NA', 'Wall St:', 'futures jump 2% before half day'],
+  ['NA', 'Vertex', '−7% as FDA delays drug ruling'],
+  ['LA', 'UN', 'urges Costa Rica to admit Albanese'],
+  ['LA', 'Guatemala:', '3.2m face acute hunger, UN says'],
+  ['EU', 'Spain:', 'Feijóo vows to quit if he loses'],
+  ['EU', 'Germany, Austria', 'seek EU-owned TikTok'],
+  ['EU', 'Eurozone', 'sentiment 95.8, lowest since June'],
+  ['EU', 'MotoGP:', 'champion Márquez, 33, to retire'],
+  ['RU', 'Russia', 'says it downed 40+ Ukrainian drones'],
+  ['RU', 'Novorossiysk:', 'drone attack wounds 3'],
+  ['ME', 'Iran', 'says it seized back 2 tankers'],
+  ['ME', 'IRGC', 'says a tanker hit a mine in Hormuz'],
+  ['AF', 'Zimbabwe:', 'up to 3m face El Niño hunger'],
+  ['AF', 'Egypt:', 'driver held over Cairo tanker blaze'],
+  ['SA', 'Pakistan', 'hosts 3-nation defence pact talks'],
+  ['SA', 'India:', 'Goyal says US trade deal “close”'],
+  ['EA', 'Japan:', 'Seki survives censure, 124–120'],
+  ['EA', 'Hong Kong:', 'ferry hits floating dock, 22 hurt'],
+  ['EA', 'Korea:', 'Kakao founder’s acquittal final'],
+  ['SE', 'Singapore', 'weighs Nvidia chip-halt reports'],
+  ['SE', 'AirAsia', 'axes 90 Philippine pilots'],
+  ['OC', 'Cricket:', 'England bowl Australia out for 108'],
+  ['OC', 'Canberra', 'sanctions 2 over 2024 firebombings'],
+  ['OC', 'PNG', 'nears Bougainville independence vote'],
+];
+const TIMELINE = [['01:00', 'NZ final count released'], ['07:00', 'Shanghai closes +3.7%'], ['07:45', 'France GDP: −0.2%'], ['10:20', 'Iran denies Kuwait raid']];
+const DATECHECK = [
+  ['THU 26', 'Kuwait drone raid · Niger attack'],
+  ['THU 26', 'EU budget summit fails · US storm'],
+  ['THU 26', 'ECB picks de Cos · Argentina vote'],
+];
+// land outlines as [lon, lat] rings, drawn equirectangular
+const LAND = [
+  [[-168,66],[-140,70],[-95,72],[-80,63],[-62,60],[-55,50],[-66,44],[-76,35],[-81,25],[-97,26],[-105,20],[-90,15],[-83,9],[-78,8],[-92,15],[-105,22],[-117,32],[-124,40],[-124,48],[-135,58],[-150,60],[-165,62]],
+  [[-50,60],[-20,70],[-25,82],[-60,82],[-70,76]],
+  [[-78,8],[-60,10],[-50,0],[-35,-6],[-40,-22],[-58,-38],[-66,-55],[-74,-50],[-72,-18],[-81,-5]],
+  [[-10,36],[-9,43],[-2,44],[-5,48],[0,50],[8,54],[10,58],[5,62],[15,69],[28,71],[40,67],[45,55],[40,45],[28,41],[26,38],[22,37],[15,38],[12,44],[3,42]],
+  [[-5,50],[1,51],[-2,56],[-6,58],[-5,54]],
+  [[-17,21],[-10,30],[-5,36],[10,37],[32,31],[35,28],[43,12],[51,12],[40,-5],[40,-15],[35,-25],[20,-35],[12,-17],[9,-1],[5,5],[-8,5],[-17,14]],
+  [[28,41],[40,45],[45,55],[40,67],[60,70],[80,73],[105,78],[140,72],[180,68],[170,60],[160,58],[142,50],[140,40],[122,40],[122,30],[110,20],[105,10],[100,14],[98,8],[92,20],[80,12],[77,8],[72,20],[66,25],[57,26],[52,17],[44,13],[35,28],[35,33]],
+  [[130,31],[141,36],[142,44],[140,41],[136,35]],
+  [[95,5],[105,-6],[115,-8],[110,-4],[100,1]], [[109,1],[118,7],[119,0],[114,-4]], [[120,-1],[125,1],[141,-3],[150,-9],[140,-8]],
+  [[114,-22],[122,-18],[130,-12],[137,-12],[142,-11],[146,-19],[153,-26],[150,-37],[140,-38],[132,-32],[115,-34]],
+  [[172,-34],[178,-38],[174,-41],[167,-46],[171,-44]],
+];
+
+// ---------- build ----------
+const leads = document.getElementById('leads');
+LEADS.forEach((s, i) => {
+  const el = document.createElement('div'); el.className = 'abs lead'; el.style.left = (16 + i * 334) + 'px';
+  el.innerHTML = `<div class="art">${ART[s.art]}<span class="num">${s.n}</span></div>
+    <div class="meta"><span>${s.place}</span><span class="tag t-${s.tag}">${s.tag}</span></div><h2>${s.h}</h2><p>${s.p}</p>`;
+  leads.appendChild(el);
+});
+CARDS.forEach((s, i) => {
+  const el = document.createElement('div'); el.className = 'abs card';
+  el.style.left = (16 + (i % 3) * 334) + 'px'; el.style.top = (344 + Math.floor(i / 3) * 82) + 'px';
+  el.innerHTML = `<div class="art">${ART[s.art]}<span class="num">${s.n}</span></div>
+    <div class="meta"><span>${s.place}</span><span class="tag t-${s.tag}">${s.tag}</span></div><h3>${s.h}</h3><p>${s.p}</p>`;
+  leads.appendChild(el);
+});
+[340, 422, 504].forEach(y => { const h = document.createElement('div'); h.className = 'hr'; h.style.top = y + 'px'; leads.appendChild(h); });
+document.getElementById('stats').innerHTML = STATS.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+const all = [...LEADS, ...CARDS];
+const counts = {}; [...all.map(s => s.r), ...D.map(d => d[0])].forEach(k => counts[k] = (counts[k] || 0) + 1);
+document.getElementById('chips').innerHTML = Object.keys(R).map(k => `<span style="background:var(--${R[k][1]})">${R[k][0].toUpperCase()} ${counts[k] || 0}</span>`).join('');
+document.getElementById('alsocount').textContent = `${D.length} MORE DISPATCHES  /  ${all.length + D.length} STORIES  /  10 REGIONS`;
+const row = (d, i) => `<div class="d"><i style="background:var(--${R[d[0]][1]})">${i + 13}</i><b>${d[1]}</b>${d[2]}</div>`;
+const split = [5, 15];
+
+const MW = 324, MH = 158, px = ([lo, la]) => [((lo + 180) / 360 * MW).toFixed(1), ((80 - la) / 135 * MH).toFixed(1)];
+const map = `<div id="maph" style="margin-top:4px">Story locator <span>PINS = STORIES 01–12</span></div>
+  <svg width="${MW}" height="${MH}" style="display:block;margin-top:2px;background:#24476a;border:1.5px solid var(--navy)">
+  ${LAND.map(r => `<polygon points="${r.map(p => px(p).join(',')).join(' ')}" fill="#e9dfc8" stroke="#c9b994" stroke-width=".8" stroke-linejoin="round"/>`).join('')}
+  ${all.map(s => { let [x, y] = px(s.at); x = Math.min(+x, MW - 10).toFixed(1); y = Math.min(+y, MH - 10).toFixed(1); return `<circle cx="${x}" cy="${y}" r="7.5" fill="#b0262d" stroke="#fff" stroke-width="1.3"/><text x="${x}" y="${(+y + 3.6).toFixed(1)}" text-anchor="middle" font-size="9.5" fill="#fff">${+s.n}</text>`; }).join('')}
+  </svg>`;
+const tl = `<div id="tl"><h5>The day in UTC</h5><ul>${TIMELINE.map(([t, s]) => `<li><b>${t}</b>${s}</li>`).join('')}</ul></div>`;
+const dc = `<div id="dc"><h5>DATE CHECK <span>LEFT OUT AS THURSDAY NEWS</span></h5>${DATECHECK.map(([d, s]) => `<div><b>${d}</b>${s}</div>`).join('')}
+  <div><b>FRI 27</b>all ${all.length + D.length} stories on this page</div></div>`;
+document.getElementById('c1').innerHTML = D.slice(0, split[0]).map((d, i) => row(d, i)).join('') + map;
+document.getElementById('c2').innerHTML = D.slice(split[0], split[1]).map((d, i) => row(d, i + split[0])).join('') + tl;
+document.getElementById('c3').innerHTML = D.slice(split[1]).map((d, i) => row(d, i + split[1])).join('') + dc;
+</script>
+</body>
+</html>
