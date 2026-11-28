@@ -25,9 +25,13 @@
   .lead { top: 120px; width: 324px; height: 214px; }
   .art { position: absolute; left: 0; top: 0; overflow: hidden; border: 1.5px solid var(--navy); background: #ddd; }
   .art svg { display: block; }
+  .lab { position: absolute; background: #b0262d; color: #fff; font-weight: 700; letter-spacing: .4px; white-space: nowrap; box-shadow: 0 1px 0 rgba(0,0,0,.25); }
+  .lead .lab { font-size: 21px; line-height: 26px; padding: 0 9px; }
+  .card .lab { font-size: 14px; line-height: 18px; padding: 0 5px; right: 3px; bottom: 3px; }
+  .bl { left: 6px; bottom: 6px; } .br { right: 6px; bottom: 6px; } .tr { right: 6px; top: 5px; }
   .num { position: absolute; left: 7px; top: 7px; background: #fffcf6; color: var(--navy); border: 1.5px solid var(--navy); font-size: 14px; font-weight: 700; padding: 1px 5px; line-height: 16px; }
-  .meta { position: absolute; display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 700; letter-spacing: .5px; color: var(--red); text-transform: uppercase; white-space: nowrap; }
-  .tag { color: #fff; font-size: 10.5px; padding: 1px 5px; letter-spacing: .6px; line-height: 13px; }
+  .meta { position: absolute; display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; font-weight: 700; letter-spacing: .4px; color: var(--red); text-transform: uppercase; white-space: nowrap; }
+  .tag { color: #fff; font-size: 11.5px; padding: 1px 5px; letter-spacing: .5px; line-height: 14px; }
   .t-OFFICIAL { background: #2f6b46; } .t-CLAIM { background: #a3342a; } .t-CLOSE { background: #4a5a70; } .t-REPORT { background: #3c5e94; }
   .lead .art { width: 324px; height: 116px; }
   .lead .meta { left: 0; top: 120px; width: 324px; }
@@ -38,7 +42,7 @@
   .card { width: 324px; height: 80px; }
   .card .art { width: 112px; height: 78px; }
   .card .num { left: 4px; top: 4px; font-size: 11.5px; line-height: 13px; padding: 0 4px; }
-  .card .meta { left: 120px; top: 0; width: 204px; font-size: 11.5px; }
+  .card .meta { left: 120px; top: -1px; width: 204px; font-size: 12.5px; }
   .card h3 { position: absolute; left: 120px; top: 14px; width: 210px; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-weight: 700; font-size: 24px; line-height: 28px; white-space: nowrap; letter-spacing: -.2px; }
   .card p { position: absolute; left: 120px; top: 43px; width: 206px; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 15px; line-height: 17px; color: var(--muted); }
   .hr { position: absolute; left: 16px; width: 992px; height: 1px; background: var(--rule); }
@@ -47,7 +51,7 @@
   #stats { left: 0; top: 592px; width: 1024px; height: 58px; background: #16344c; display: flex; align-items: center; color: #fff; }
   #stats div { flex: 1; display: flex; align-items: center; padding: 0 10px 0 16px; border-right: 1px solid #3d5a73; height: 40px; }
   #stats div:last-child { border-right: 0; }
-  #stats b { font-family: Georgia, serif; font-size: 33px; color: #f2c46b; margin-right: 10px; white-space: nowrap; letter-spacing: -.8px; }
+  #stats b { font-family: Georgia, serif; font-size: 31px; color: #f2c46b; margin-right: 10px; white-space: nowrap; letter-spacing: -.8px; }
   #stats span { font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 15px; line-height: 17px; color: #e7edf3; white-space: nowrap; }
 
   /* also on friday */
@@ -55,7 +59,7 @@
   #alsohead h4 { font-family: Georgia, serif; font-size: 29px; line-height: 32px; font-weight: 700; color: var(--navy); }
   #alsohead span { font-size: 14px; font-weight: 700; color: var(--red); letter-spacing: .6px; padding-bottom: 4px; }
   #chips { left: 16px; top: 692px; width: 992px; height: 19px; display: flex; gap: 3px; }
-  #chips span { flex: auto; color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: .4px; display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+  #chips span { flex: auto; color: #fff; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; display: flex; align-items: center; justify-content: center; white-space: nowrap; }
   .col { top: 716px; width: 324px; }
   .d { height: 20px; display: flex; align-items: center; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 16.5px; line-height: 20px; white-space: nowrap; overflow: hidden; font-weight: 600; letter-spacing: -.1px; }
   .d:nth-child(odd) { background: #efe7d6; }
@@ -64,7 +68,7 @@
 
   /* map, timeline, date check */
   #maph { font-family: Georgia, serif; font-size: 20px; line-height: 22px; font-weight: 700; color: var(--navy); display: flex; justify-content: space-between; align-items: baseline; margin-top: 2px; }
-  #maph span { font-family: Bahnschrift, sans-serif; font-size: 11.5px; color: var(--red); letter-spacing: .5px; }
+  #maph span { font-family: Bahnschrift, sans-serif; font-size: 12.5px; color: var(--red); letter-spacing: .5px; }
   #tl { display: flex; gap: 8px; margin-top: 3px; }
   #tl h5 { font-family: Georgia, serif; font-size: 17px; line-height: 19px; color: var(--navy); width: 62px; flex: none; padding-top: 2px; }
   #tl ul { list-style: none; border-left: 2px dotted var(--red); padding-left: 8px; }
@@ -72,10 +76,10 @@
   #tl li b { color: var(--red); display: inline-block; width: 42px; }
   #dc { margin-top: 3px; border: 2px solid var(--red); background: #fbecea; padding: 2px 8px 3px; }
   #dc h5 { font-size: 16px; line-height: 19px; color: var(--red); letter-spacing: .6px; display: flex; justify-content: space-between; align-items: baseline; }
-  #dc h5 span { font-size: 11px; }
+  #dc h5 span { font-size: 12.5px; }
   #dc div { font-family: 'Bahnschrift SemiCondensed', Bahnschrift, sans-serif; font-size: 14.5px; line-height: 17px; white-space: nowrap; }
   #dc div b { color: var(--red); margin-right: 5px; }
-  #foot { left: 0; top: 1004px; width: 1024px; height: 20px; background: var(--navy); color: #dfe6ee; font-size: 11.5px; display: flex; justify-content: space-between; align-items: center; padding: 0 16px; letter-spacing: .4px; }
+  #foot { left: 0; top: 1004px; width: 1024px; height: 20px; background: var(--navy); color: #dfe6ee; font-size: 12.5px; display: flex; justify-content: space-between; align-items: center; padding: 0 16px; letter-spacing: .4px; }
 </style>
 </head>
 <body>
@@ -91,7 +95,7 @@
 <div id="c1" class="abs col" style="left:16px"></div>
 <div id="c2" class="abs col" style="left:350px"></div>
 <div id="c3" class="abs col" style="left:684px"></div>
-<div id="foot" class="abs"><span>RNZ · ABC · AL JAZEERA · FRANCE 24 · EURONEWS · CNBC · AFRICANEWS · DAWN · MERCOPRESS</span><span>OFFICIAL on record · CLAIM one side · CLOSE final prices · REPORT media</span></div>
+<div id="foot" class="abs"><span>RNZ · ABC · AL JAZEERA · FRANCE 24 · EURONEWS · CNBC · DAWN</span><span>OFFICIAL on record · CLAIM one side · CLOSE final price · REPORT media</span></div>
 
 <script>
 const R = { NA: ['N. America', 'na'], LA: ['Latin America', 'la'], EU: ['Europe', 'eu'], RU: ['Russia–Ukraine', 'ru'], ME: ['Middle East', 'me'],
@@ -117,9 +121,9 @@ const ART = {
       <path d="M55 -15 h13 v8 h-13z" fill="#1f3c74"/><path d="M57 -12 h3 v1.5 h-3z M63 -13 h2.5 v1.5 h-2.5z" fill="#c8102e"/>
       ${rep(9, i => `<rect x="${19 + i * 8.4}" y="40" width="4.6" height="15" fill="#5d6b78"/>`)}
     </g>
-    <g transform="translate(150 32)"><rect width="56" height="40" rx="3" fill="#fffcf6" stroke="#13202f" stroke-width="1.3"/>
-      <rect x="6" y="8" width="44" height="7" fill="#1f5fa8"/><rect x="6" y="19" width="43" height="7" fill="#c8382f"/><text x="28" y="36" text-anchor="middle" font-size="7.5" fill="#13202f" font-family="Bahnschrift" font-weight="700">66 NEEDED</text></g>
-    <g transform="translate(266 94)">
+    <g transform="translate(152 58)"><rect width="40" height="30" fill="#fffcf6" stroke="#13202f" stroke-width="1.3"/><rect x="10" y="-3" width="20" height="5" fill="#13202f"/>
+      <rect x="14" y="-14" width="12" height="15" fill="#fff" stroke="#9aa3ab"/><path d="M16 -9 h8 M16 -6 h6" stroke="#9aa3ab"/></g>
+    <g transform="translate(266 101)">
       ${(() => { let s = ''; [[24, 8], [34, 12], [44, 15], [54, 19], [64, 23]].forEach(([r, n]) => { for (let i = 0; i < n; i++) { const a = Math.PI - (i + .5) * Math.PI / n;
         const x = r * Math.cos(a), y = -r * Math.sin(a); s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.1" fill="${x < 0 || (Math.abs(x) < .5 && i % 2) ? '#1f5fa8' : '#c8382f'}"/>`; } }); return s; })()}
       <rect x="-.8" y="-72" width="1.6" height="74" fill="#13202f"/>
@@ -134,7 +138,6 @@ const ART = {
       <path d="M0 22 L56 4 L112 22Z" fill="#efe8da" stroke="#9c927f"/><rect x="0" y="22" width="112" height="8" fill="#e3dac8" stroke="#9c927f"/>
       ${rep(6, i => `<rect x="${6 + i * 18}" y="30" width="10" height="48" fill="#f4eee2" stroke="#b5aa94" stroke-width=".8"/><rect x="${5 + i * 18}" y="76" width="12" height="4" fill="#d8ceba"/>`)}
       <rect x="-4" y="80" width="120" height="10" fill="#d3c8b2"/>
-      <rect x="20" y="36" width="72" height="12" fill="#1c3b6e"/><text x="56" y="45" text-anchor="middle" font-size="8.5" fill="#fff" font-family="Bahnschrift" font-weight="700">NEW YORK</text>
       ${rep(3, i => `<rect x="${30 + i * 26}" y="10" width="1.4" height="14" fill="#5b5249"/><path d="M${31.4 + i * 26} 10 h10 v6 h-10z" fill="#b22234"/><path d="M${31.4 + i * 26} 10 h4 v3 h-4z" fill="#3c3b6e"/>`)}
     </g>
     <g transform="translate(176 6)">
@@ -142,9 +145,7 @@ const ART = {
       ${rep(5, i => `<rect x="10" y="${16 + i * 18}" width="122" height=".7" fill="#2c3f58"/>`)}
       ${[[10, 70, 86, 1], [24, 74, 90, 0], [38, 62, 78, 1], [52, 52, 66, 1], [66, 56, 64, 0], [80, 40, 56, 1], [94, 30, 44, 1], [108, 22, 34, 1], [122, 12, 26, 1]].map(([x, t, b, up]) =>
         `<rect x="${x + 3.6}" y="${t - 5}" width="1.4" height="${b - t + 10}" fill="${up ? '#5fd38a' : '#e0695c'}"/><rect x="${x}" y="${t}" width="8.5" height="${b - t}" fill="${up ? '#3fbf6f' : '#d9544a'}"/>`).join('')}
-      <path d="M8 92 L40 78 L66 64 L96 40 L132 14" fill="none" stroke="#f2c46b" stroke-width="2.4"/><path d="M134 12 l-11 2 l7 7z" fill="#f2c46b"/>
-      <text x="10" y="100" font-size="10" fill="#9fb3c8" font-family="Bahnschrift">DOW · S&amp;P 500 · NASDAQ</text>
-    </g></svg>`,
+      <path d="M8 92 L40 78 L66 64 L96 40 L132 14" fill="none" stroke="#f2c46b" stroke-width="2.4"/><path d="M134 12 l-11 2 l7 7z" fill="#f2c46b"/>    </g></svg>`,
 
   ukraine: `<svg width="324" height="116" viewBox="0 0 324 116">${grad('g3', '#9fc6e6', '#e6eef2')}
     <rect width="324" height="116" fill="url(#g3)"/>
@@ -179,8 +180,7 @@ const ART = {
     <rect x="54" y="26" width="2.5" height="34" fill="#58606a"/><path d="M44 18 Q55 34 66 18Z" fill="#9aa5b0" stroke="#58606a"/>
     <path d="M36 44 C30 30 44 22 38 8 C50 18 52 30 46 44Z" fill="#5a544e" opacity=".5"/>
     <g transform="translate(74 10)"><rect width="30" height="7" fill="#239f40"/><rect y="7" width="30" height="7" fill="#fff"/><rect y="14" width="30" height="7" fill="#da0000"/><rect x="-1.5" width="1.5" height="44" fill="#5b5249"/></g>
-    <g transform="translate(4 14) rotate(-6)" fill="#3b3a3e"><path d="M0 8 L28 6 L30 8 L28 10 Z"/><path d="M12 8 L6 -2 L16 7Z"/><path d="M12 8 L6 18 L16 9Z"/></g>
-    <text x="89" y="48" text-anchor="middle" font-size="11" font-family="Bahnschrift" font-weight="700" fill="#a3342a">“NOT US”</text></svg>`,
+    <g transform="translate(4 14) rotate(-6)" fill="#3b3a3e"><path d="M0 8 L28 6 L30 8 L28 10 Z"/><path d="M12 8 L6 -2 L16 7Z"/><path d="M12 8 L6 18 L16 9Z"/></g></svg>`,
 
   france: `<svg width="112" height="78" viewBox="0 0 112 78">${grad('s3', '#cfe0f0', '#f4efe4')}
     <rect width="112" height="78" fill="url(#s3)"/>
@@ -189,7 +189,7 @@ const ART = {
     <path d="M0 70 h112 v8 h-112z" fill="#8fa38a"/>
     <rect x="58" y="12" width="48" height="46" rx="3" fill="#fffcf6" stroke="#3c4a5e"/>
     <rect x="62" y="20" width="6" height="22" fill="#7fae8c"/><rect x="72" y="26" width="6" height="16" fill="#7fae8c"/><rect x="82" y="42" width="6" height="4" fill="#d9544a"/><rect x="92" y="42" width="6" height="8" fill="#d9544a"/>
-    <rect x="61" y="42" width="40" height="1" fill="#3c4a5e"/><text x="82" y="56" text-anchor="middle" font-size="7" fill="#3c4a5e" font-family="Bahnschrift">GDP · Q3</text></svg>`,
+    <rect x="61" y="42" width="40" height="1" fill="#3c4a5e"/></svg>`,
 
   india: `<svg width="112" height="78" viewBox="0 0 112 78">${grad('s4', '#f6d9b4', '#fbf1e2')}
     <rect width="112" height="78" fill="url(#s4)"/>
@@ -214,7 +214,7 @@ const ART = {
     <g transform="translate(8 10)"><rect width="13" height="26" fill="#006847"/><rect x="13" width="13" height="26" fill="#fff"/><rect x="26" width="13" height="26" fill="#ce1126"/><circle cx="19.5" cy="13" r="3.5" fill="#a5742c"/><rect x="-1.5" width="1.5" height="56" fill="#5b5249"/></g>
     <g transform="translate(66 10)">${rep(7, i => `<rect y="${i * 3.7}" width="40" height="3.7" fill="${i % 2 ? '#fff' : '#b22234'}"/>`)}<rect width="17" height="14" fill="#3c3b6e"/><rect x="40" width="1.5" height="56" fill="#5b5249"/></g>
     <rect x="0" y="66" width="112" height="12" fill="#c9a77a"/>
-    <g transform="translate(42 34)"><rect width="28" height="40" rx="4" fill="#26323f"/><rect x="3" y="5" width="22" height="28" fill="#cfe3f3"/><text x="14" y="23" text-anchor="middle" font-size="10" font-family="Bahnschrift" font-weight="700" fill="#b0262d">DEA</text></g>
+    <g transform="translate(42 34)"><rect width="28" height="40" rx="4" fill="#26323f"/><rect x="3" y="5" width="22" height="28" fill="#cfe3f3"/><path d="M8 12 h12 M8 17 h9 M8 22 h11" stroke="#7a8a99" stroke-width="2"/></g>
     <path d="M30 38 l8 6 m0 -6 l-8 6" stroke="#b0262d" stroke-width="2.4"/></svg>`,
 
   kenya: `<svg width="112" height="78" viewBox="0 0 112 78">${grad('s7', '#e9dcc4', '#f7f1e6')}
@@ -239,42 +239,42 @@ const ART = {
     <rect x="0" y="14" width="112" height="16" fill="#2a4a7a"/>${rep(14, i => `<circle cx="${4 + i * 8}" cy="22" r="2.6" fill="${['#f0b37a', '#d9d2c2', '#8a6a52'][i % 3]}"/>`)}
     <ellipse cx="56" cy="62" rx="58" ry="17" fill="#e6f1f8"/><path d="M14 66 q30 -14 76 -2 M24 72 q30 -8 60 0" fill="none" stroke="#b5cfe0" stroke-width="1.4"/>
     <g transform="translate(56 34)" fill="#1d2a44"><circle cx="0" cy="-2" r="4"/><path d="M-3 2 h6 l2 14 h-10z"/><path d="M-3 4 l-14 -6 l1 -2 l14 4z"/><path d="M3 4 l14 -8 l1 2 l-14 8z"/>
-      <path d="M-3 16 l-2 14 h3 l2 -12z"/><path d="M2 16 l10 10 l-2 2 l-10 -9z"/><rect x="-7" y="30" width="8" height="1.5"/></g>
-    <g transform="translate(84 40)"><rect width="24" height="13" rx="2" fill="#fffcf6" stroke="#1d2a44"/><text x="12" y="10" text-anchor="middle" font-size="8.5" font-family="Bahnschrift" font-weight="700" fill="#b0262d">WR</text></g></svg>`,
+      <path d="M-3 16 l-2 14 h3 l2 -12z"/><path d="M2 16 l10 10 l-2 2 l-10 -9z"/><rect x="-7" y="30" width="8" height="1.5"/></g></svg>`,
 };
 
 // ---------- stories: every one happened, or was first reported, on Friday 27 November 2026 ----------
 const LEADS = [
-  { n: '01', art: 'nz', r: 'OC', at: [174.8, -41.3], place: 'Wellington, New Zealand', tag: 'OFFICIAL', h: 'NZ election deadlocked',
+  { n: '01', art: 'nz', r: 'OC', at: [174.8, -41.3], place: 'Wellington, New Zealand', tag: 'OFFICIAL', lab: 'ONE SEAT SHORT', lp: 'tr', h: 'NZ election deadlocked',
     p: 'Final count gives Luxon’s coalition 65 of 130 seats, one short of a majority.' },
-  { n: '02', art: 'wallst', r: 'NA', at: [-74, 40.7], place: 'Wall Street, New York', tag: 'CLOSE', h: 'Wall St’s best week',
+  { n: '02', art: 'wallst', r: 'NA', at: [-74, 40.7], place: 'Wall Street, New York', tag: 'CLOSE', lab: 'S&P 500 +1.6%', lp: 'bl', h: 'Wall St’s best week',
     p: 'S&P 500 +1.6%, Dow +1.2% on Black Friday; the Dow’s best week since 2022.' },
-  { n: '03', art: 'ukraine', r: 'RU', at: [30.7, 46.5], place: 'Kyiv / Black Sea', tag: 'OFFICIAL', h: 'Kyiv offers sea truce',
+  { n: '03', art: 'ukraine', r: 'RU', at: [30.7, 46.5], place: 'Kyiv / Black Sea', tag: 'OFFICIAL', lab: 'CEASEFIRE OFFER', lp: 'bl', h: 'Kyiv offers sea truce',
     p: 'FM Sybiha: Ukraine is “ready for a ceasefire” in the Black Sea and awaits Russia’s reply.' },
 ];
 const CARDS = [
-  { n: '04', art: 'canada', r: 'NA', at: [-75.7, 45.4], place: 'Ottawa', tag: 'OFFICIAL', h: 'Court backs Bill 21', p: 'Top court upholds Quebec’s religious-symbols ban.' },
-  { n: '05', art: 'iran', r: 'ME', at: [48, 29.4], place: 'Tehran / Kuwait', tag: 'CLAIM', h: 'Iran denies raid', p: 'Araghchi calls the Kuwait strike that killed 2 Italians “suspicious”.' },
-  { n: '06', art: 'france', r: 'EU', at: [2.35, 48.9], place: 'Paris', tag: 'OFFICIAL', h: 'France in recession', p: 'GDP −0.2% in Q3; S&P cuts its outlook.' },
-  { n: '07', art: 'india', r: 'SA', at: [77.2, 28.6], place: 'New Delhi', tag: 'REPORT', h: 'Bill for 815 MPs', p: 'Cabinet clears plan to lift Lok Sabha seats from 543.' },
-  { n: '08', art: 'sub', r: 'RU', at: [39.8, 64.6], place: 'Severodvinsk, Russia', tag: 'OFFICIAL', h: 'Putin unveils sub', p: 'Perm is the first to carry Zircon hypersonic missiles.' },
-  { n: '09', art: 'mexico', r: 'LA', at: [-99.1, 19.4], place: 'Mexico City', tag: 'OFFICIAL', h: 'Mexico protests to US', p: 'Sheinbaum files complaint over a DEA tip line on cartels.' },
-  { n: '10', art: 'kenya', r: 'AF', at: [39.7, -4.05], place: 'Mombasa, Kenya', tag: 'OFFICIAL', h: 'Cult leader guilty', p: 'Manslaughter verdict over 123 starvation deaths.' },
-  { n: '11', art: 'hunger', r: 'AF', at: [30, 13], place: 'Rome · FAO–WFP', tag: 'OFFICIAL', h: '16 hunger hotspots', p: 'El Niño hits southern Africa; famine risk in Sudan.' },
-  { n: '12', art: 'skate', r: 'EA', at: [139.7, 35.7], place: 'Tokyo · NHK Trophy', tag: 'OFFICIAL', h: 'Malinin world record', p: '114.81 in the short programme beats Chen’s 113.97.' },
+  { n: '04', art: 'canada', r: 'NA', at: [-75.7, 45.4], place: 'Ottawa', tag: 'OFFICIAL', lab: 'BAN UPHELD', h: 'Court backs Bill 21', p: 'Top court upholds Quebec’s religious-symbols ban.' },
+  { n: '05', art: 'iran', r: 'ME', at: [48, 29.4], place: 'Tehran / Kuwait', tag: 'CLAIM', lab: 'DENIAL', h: 'Iran denies raid', p: 'Araghchi calls the Kuwait strike that killed 2 Italians “suspicious”.' },
+  { n: '06', art: 'france', r: 'EU', at: [2.35, 48.9], place: 'Paris', tag: 'OFFICIAL', lab: 'GDP −0.2%', h: 'France in recession', p: 'Q3 output shrinks; rating outlook cut to negative.' },
+  { n: '07', art: 'india', r: 'SA', at: [77.2, 28.6], place: 'New Delhi', tag: 'REPORT', lab: '543 → 815', h: 'Bill for 815 MPs', p: 'Cabinet clears plan to enlarge the Lok Sabha.' },
+  { n: '08', art: 'sub', r: 'RU', at: [39.8, 64.6], place: 'Severodvinsk', tag: 'OFFICIAL', lab: 'NEW SUB', h: 'Putin unveils sub', p: 'Moscow says the Perm carries Zircon hypersonic missiles.' },
+  { n: '09', art: 'mexico', r: 'LA', at: [-99.1, 19.4], place: 'Mexico City', tag: 'OFFICIAL', lab: 'COMPLAINT', h: 'Mexico protests to US', p: 'Sheinbaum objects to a DEA tip line on cartels.' },
+  { n: '10', art: 'kenya', r: 'AF', at: [39.7, -4.05], place: 'Mombasa, Kenya', tag: 'OFFICIAL', lab: 'GUILTY', h: 'Cult leader guilty', p: 'Manslaughter verdict over 123 starvation deaths.' },
+  { n: '11', art: 'hunger', r: 'AF', at: [30, 13], place: 'FAO–WFP report', tag: 'OFFICIAL', lab: '16 HOTSPOTS', h: 'UN hunger warning', p: 'El Niño hits southern Africa; famine risk in Sudan.' },
+  { n: '12', art: 'skate', r: 'EA', at: [139.7, 35.7], place: 'Tokyo', tag: 'OFFICIAL', lab: 'RECORD', h: 'Malinin scores 114.81', p: 'Beats Nathan Chen’s 113.97 short-programme mark.' },
 ];
 const STATS = [
   ['+3.7%', 'Shanghai stocks on a<br>state support pledge'],
+  ['+2.3%', 'Nasdaq in the Black<br>Friday half-day'],
   ['20.1%', 'jump in China’s<br>industrial profits, Oct'],
   ['€210bn', 'Germany’s record<br>2027 borrowing'],
-  ['7 days', 'above 2°C of<br>warming: a first'],
 ];
 const D = [
   ['NA', 'OpenAI', 'countersues Apple over trade secrets'],
   ['NA', 'USAF:', 'hackers breach Cloud One platform'],
-  ['LA', 'Paraguay:', 'ex-minister held in bank probe'],
   ['LA', 'Guatemala:', '3.2m face acute hunger, UN says'],
   ['LA', 'UN', 'urges Costa Rica to admit Albanese'],
+  ['EU', 'UK:', 'cyber incident shuts benefit sites'],
+  ['EU', 'Amazon:', 'strikes, protests in 20+ countries'],
   ['EU', 'Spain:', 'campaign ends before Sunday’s vote'],
   ['EU', 'Serbia:', 'students pick a chemist for president'],
   ['EU', 'Latvia:', 'NATO jets scrambled after drone'],
@@ -287,7 +287,6 @@ const D = [
   ['ME', 'Trump', 'backs Iraq’s oil-smuggling crackdown'],
   ['AF', 'Burundi', 'bars opposition chief Rwasa from vote'],
   ['AF', 'Uganda', 'to pull troops out of Lubero, DR Congo'],
-  ['AF', 'Uganda', 'starts mRNA Ebola vaccine trial'],
   ['SA', 'Delhi:', 'police free 164 from a scam ring'],
   ['SA', 'Bangladesh:', 'measles toll this year 1,371'],
   ['EA', 'Japan:', 'Seki survives censure vote, 124–120'],
@@ -298,7 +297,7 @@ const D = [
   ['OC', 'Brisbane:', 'ex-RAAF pilot guilty of wife’s murder'],
   ['OC', 'PNG', 'nears Bougainville independence vote'],
 ];
-const TIMELINE = [['01:00', 'NZ final count released'], ['07:00', 'Shanghai closes +3.7%'], ['18:00', 'Wall St closes, S&P +1.6%'], ['22:00', 'S&P cuts France outlook']];
+const TIMELINE = [['01:00', 'NZ final count released'], ['07:00', 'Shanghai closes +3.7%'], ['18:00', 'Wall St closes, S&P +1.6%'], ['22:00', 'France rating outlook cut']];
 const DATECHECK = [
   ['THU 26', 'Kuwait drone raid · Odesa grain ships hit'],
   ['THU 26', 'Niger attack · EU summit fails · US storm'],
@@ -322,14 +321,14 @@ const LAND = [
 const leads = document.getElementById('leads');
 LEADS.forEach((s, i) => {
   const el = document.createElement('div'); el.className = 'abs lead'; el.style.left = (16 + i * 334) + 'px';
-  el.innerHTML = `<div class="art">${ART[s.art]}<span class="num">${s.n}</span></div>
+  el.innerHTML = `<div class="art">${ART[s.art]}<span class="num">${s.n}</span><span class="lab ${s.lp}">${s.lab}</span></div>
     <div class="meta"><span>${s.place}</span><span class="tag t-${s.tag}">${s.tag}</span></div><h2>${s.h}</h2><p>${s.p}</p>`;
   leads.appendChild(el);
 });
 CARDS.forEach((s, i) => {
   const el = document.createElement('div'); el.className = 'abs card';
   el.style.left = (16 + (i % 3) * 334) + 'px'; el.style.top = (344 + Math.floor(i / 3) * 82) + 'px';
-  el.innerHTML = `<div class="art">${ART[s.art]}<span class="num">${s.n}</span></div>
+  el.innerHTML = `<div class="art">${ART[s.art]}<span class="num">${s.n}</span><span class="lab">${s.lab}</span></div>
     <div class="meta"><span>${s.place}</span><span class="tag t-${s.tag}">${s.tag}</span></div><h3>${s.h}</h3><p>${s.p}</p>`;
   leads.appendChild(el);
 });
